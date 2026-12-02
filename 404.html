@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صفحه پیدا نشد | مهره‌چین</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#f2ece1">
+<meta property="og:title" content="صفحه پیدا نشد | مهره‌چین">
+<meta property="og:description" content="">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:image" content="img/hero.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/vazir-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/markazi-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">رفتن به محتوا</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="مهره‌چین، صفحهٔ اصلی"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="5" r="2.6" fill="#2f847c" stroke="none"/><circle cx="25.5" cy="10.5" r="1.9" fill="currentColor" stroke="none"/><circle cx="6.5" cy="10.5" r="1.9" fill="currentColor" stroke="none"/></svg>مهره‌چین</a>
+  <nav class="nav" id="nav" aria-label="منوی اصلی">
+    <a href="shop.html">فروشگاه</a>
+    <a href="index.html#stones">سنگ‌ها</a>
+    <a href="index.html#size">راهنمای سایز</a>
+    <a href="index.html#about">دربارهٔ کارگاه</a>
+    <a href="index.html#order">سفارش</a>
+  </nav>
+  <button class="bag" type="button" data-bag aria-label="سبد سفارش">سبد <b id="count">۰</b></button>
+  <button class="burger" type="button" aria-label="منو" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</div></header>
+<main id="main" class="wrap" style="padding:120px 0;text-align:center"><h1>این رشته به جایی نرسید</h1><p class="lead" style="margin:0 auto 30px">صفحه‌ای که دنبالش بودید وجود ندارد.</p><a class="btn" href="index.html" style="display:inline-flex;width:auto">بازگشت به خانه</a></main>
+<footer><div class="wrap">
+  <p class="demo">این سایت یک نمونه‌کار طراحی از استودیو شاپینو است. مهره‌چین یک برند فرضی است؛ محصولات، قیمت‌ها و سفارش‌ها واقعی نیستند و پرداختی انجام نمی‌شود. عکس‌ها از Pexels.</p>
+  <p>طراحی و توسعه: <a href="https://instagram.com/shopino.studio" rel="noopener" class="link">@shopino.studio</a></p>
+</div></footer>
+<aside class="drawer" id="drawer" aria-label="سبد سفارش" aria-hidden="true">
+  <header><h2>سبد سفارش</h2><button class="x" type="button" aria-label="بستن">×</button></header>
+  <div class="items" id="items"></div>
+  <div class="dfoot">
+    <div class="sum t"><span>جمع</span><span class="num" id="sum">۰ تومان</span></div>
+    <textarea id="note" placeholder="توضیحات (سایز، رنگ، آدرس ارسال…)" aria-label="توضیحات سفارش"></textarea>
+    <a class="btn" id="send" href="#" target="_blank" rel="noopener" aria-disabled="true">ارسال سفارش در واتساپ</a>
+    <p class="note">سفارش به صورت پیام آماده در واتساپ باز می‌شود و پرداخت آنلاین ندارد. شمارهٔ واتساپ در این نمونه فرضی است.</p>
+  </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
